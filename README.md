@@ -28,7 +28,7 @@ cd CV-Midterm-Task1
 conda create -n cv_hw python=3.9 -y
 conda activate cv_hw
 
-# 3. 一键安装所有核心依赖 (包含 PyTorch-GPU 及 SwanLab)
+# 3. 一键安装所有核心依赖
 pip install -r requirements.txt
 ```
 
@@ -83,13 +83,13 @@ python main.py --mode search --model resnet34
 
 ---
 
-## 5. 模型权重下载 (Pre-trained Weights)
+## 5. 模型权重下载
 
 为方便直接测试，我已将上述四个实验跑出的最优模型权重 (`.pth` 文件) 打包上传。你可以下载后放入 `weights/best/` 目录中使用。
 
 - **网盘链接**: https://drive.google.com/drive/folders/1yxJppv6c99T6phcsvxckmv8gg_gPNFyn?usp=sharing
 
 ```bash
-# 测试模型准确率的指令示例 (需先下载权重文件)
+# 测试模型的指令示例 (需先下载权重文件)
 python main.py --mode eval --config baseline --ckpt baseline_r34_best.pth
 ```
