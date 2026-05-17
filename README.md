@@ -8,7 +8,7 @@
 
 | 模型架构 | 预训练 (ImageNet) | 最佳验证集准确率 (Val Acc) | 核心特性 |
 | :--- | :---: | :---: | :--- |
-| **Swin-Transformer (Swin-T)** | ✅ | **97.01%** | 全局自注意力机制，降维打击 |
+| **Swin-Transformer (Swin-T)** | ✅ | **97.01%** | 全局自注意力机制 |
 | **ResNet-34 (Baseline)** | ✅ | **94.84%** | 分层学习率最佳实践 |
 | **SE-ResNet-34** | ✅ | 94.70% | 引入 Squeeze-and-Excitation 通道注意力 |
 | **ResNet-34 (Ablation)** | ❌ | 19.02% | 预训练消融实验对照组 |
@@ -87,8 +87,7 @@ python main.py --mode search --model resnet34
 
 为方便直接测试，我已将上述四个实验跑出的最优模型权重 (`.pth` 文件) 打包上传。你可以下载后放入 `weights/best/` 目录中使用。
 
-- **网盘链接**: [在此处填写你的百度网盘/阿里云盘链接]
-- **提取码**: [填写提取码]
+- **网盘链接**: https://drive.google.com/drive/folders/1yxJppv6c99T6phcsvxckmv8gg_gPNFyn?usp=sharing
 
 ```bash
 # 测试模型准确率的指令示例 (需先下载权重文件)
